@@ -400,72 +400,64 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center pt-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <!-- Left Content -->
-                <div class="space-y-8" data-aos="fade-right" data-aos-duration="1000">
-                    <h3 class="text-xl text-slate-400">Hello, I'm</h3>
-                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold">
+    <section id="home" class="min-h-screen flex items-center pt-16 relative overflow-hidden">
+        <!-- Video Background -->
+        <video autoplay controls playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="Man_speaking_at_technology_inter…_202607280820.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Dark Overlay for Readability -->
+        <div class="absolute inset-0 bg-slate-900/70 z-10 pointer-events-none"></div>
+
+        <!-- Foreground Content -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-20">
+            <div class="max-w-md ml-auto text-right mr-4 sm:mr-8 lg:mr-20 xl:mr-24">
+                <div class="space-y-6 lg:space-y-8" data-aos="fade-up" data-aos-duration="1000">
+                    <h3 class="text-lg sm:text-xl text-slate-300">Hello, I'm</h3>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight text-white">
                         Qaswar Abbas
                     </h1>
-                    <h2 class="text-2xl sm:text-3xl font-semibold text-primary-500">
+                    <h2 class="text-xl sm:text-2xl lg:text-3xl font-semibold text-primary-400">
                         <span id="typed-text"></span><span class="typing-cursor">|</span>
                     </h2>
-                    <p class="text-lg text-slate-400 max-w-xl">
+                    <p class="text-base sm:text-lg text-slate-300 max-w-xl ml-auto leading-relaxed">
                         Passionate Computer Science student with expertise in web development,
                         AI, and IoT solutions. Turning ideas into reality through code.
                     </p>
-                    <div class="flex flex-wrap gap-4">
+                    <div class="flex flex-wrap gap-4 justify-end pt-2">
                         <a href="mailto:qaswarali675@gmail.com"
-                            class="gradient-bg text-white px-8 py-3 rounded-full font-semibold transition-all hover:shadow-lg hover:shadow-primary-500/30">
+                            class="gradient-bg text-white px-6 sm:px-8 py-3 rounded-full font-semibold transition-all hover:shadow-lg hover:shadow-primary-500/30 text-sm sm:text-base">
                             Contact Me
                         </a>
                         <button onclick="downloadCV()"
-                            class="border-2 border-primary-500 text-primary-500 hover:bg-primary-500 hover:text-white px-8 py-3 rounded-full font-semibold transition-all">
+                            class="border-2 border-primary-500 text-primary-400 hover:bg-primary-500 hover:text-white px-6 sm:px-8 py-3 rounded-full font-semibold transition-all text-sm sm:text-base">
                             Download CV <i class="fas fa-download ml-2"></i>
                         </button>
                     </div>
-                    <div class="flex space-x-6">
+                    <div class="flex space-x-5 sm:space-x-6 justify-end pt-2">
                         <a href="https://github.com" target="_blank"
-                            class="text-slate-400 hover:text-primary-500 transition-colors text-2xl">
+                            class="text-slate-300 hover:text-primary-400 transition-colors text-xl sm:text-2xl">
                             <i class="fab fa-github"></i>
                         </a>
                         <a href="https://linkedin.com" target="_blank"
-                            class="text-slate-400 hover:text-primary-500 transition-colors text-2xl">
+                            class="text-slate-300 hover:text-primary-400 transition-colors text-xl sm:text-2xl">
                             <i class="fab fa-linkedin"></i>
                         </a>
                         <a href="mailto:qaswarali675@gmail.com"
-                            class="text-slate-400 hover:text-primary-500 transition-colors text-2xl">
+                            class="text-slate-300 hover:text-primary-400 transition-colors text-xl sm:text-2xl">
                             <i class="fas fa-envelope"></i>
                         </a>
                         <a href="https://twitter.com" target="_blank" rel="noopener"
-                            class="text-slate-400 hover:text-primary-500 transition-colors text-2xl">
+                            class="text-slate-300 hover:text-primary-400 transition-colors text-xl sm:text-2xl">
                             <i class="fab fa-twitter"></i>
                         </a>
                     </div>
                 </div>
-
-                <!-- Right Image -->
-                <div class="relative flex justify-center lg:justify-end" data-aos="fade-left" data-aos-duration="1000">
-                    <div class="relative">
-                        <div
-                            class="w-80 h-80 sm:w-96 sm:h-96 bg-gradient-to-br from-primary-500/20 to-accent-500/20 rounded-3xl border border-slate-800 backdrop-blur-sm flex items-center justify-center overflow-hidden tilt-image glow-3d">
-                            <img src="qaswar.jpeg" alt="Qaswar Abbas Profile Picture"
-                                class="w-full h-full object-cover">
-                        </div>
-                        <!-- Decorative Elements -->
-                        <div
-                            class="absolute -top-4 -right-4 w-20 h-20 bg-primary-500/20 rounded-full blur-xl floating-shape">
-                        </div>
-                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-accent-500/20 rounded-full blur-xl floating-shape"
-                            style="animation-delay: 2s;"></div>
-                    </div>
-                </div>
             </div>
         </div>
-        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2">
-            <a href="#about" class="text-slate-400 hover:text-primary-500 transition-colors animate-bounce block">
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
+            <a href="#about" class="text-slate-300 hover:text-primary-400 transition-colors animate-bounce block">
                 <i class="fas fa-chevron-down text-2xl"></i>
             </a>
         </div>
@@ -567,47 +559,23 @@
                     <h3 class="text-xl font-semibold mb-6 flex items-center">
                         <i class="fas fa-code text-primary-500 mr-3"></i> Programming
                     </h3>
-                    <div class="space-y-4">
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">C++</span>
-                                <span class="text-primary-500">90%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Java</span>
-                                <span class="text-primary-500">85%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Python</span>
-                                <span class="text-primary-500">88%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">JavaScript</span>
-                                <span class="text-primary-500">82%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 82%"></div>
-                            </div>
-                        </div>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-code text-primary-500 mr-2"></i> C++
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-java text-primary-500 mr-2"></i> Java
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-python text-primary-500 mr-2"></i> Python
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-js text-primary-500 mr-2"></i> JavaScript
+                        </span>
                     </div>
                 </div>
 
@@ -617,77 +585,35 @@
                     <h3 class="text-xl font-semibold mb-6 flex items-center">
                         <i class="fas fa-globe text-primary-500 mr-3"></i> Web Development
                     </h3>
-                    <div class="space-y-4">
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">HTML5</span>
-                                <span class="text-primary-500">95%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">CSS3</span>
-                                <span class="text-primary-500">90%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Bootstrap</span>
-                                <span class="text-primary-500">88%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 88%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Tailwind CSS</span>
-                                <span class="text-primary-500">85%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">React.js</span>
-                                <span class="text-primary-500">80%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">PHP</span>
-                                <span class="text-primary-500">75%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 75%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">MySQL</span>
-                                <span class="text-primary-500">82%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 82%"></div>
-                            </div>
-                        </div>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-html5 text-primary-500 mr-2"></i> HTML5
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-css3-alt text-primary-500 mr-2"></i> CSS3
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-bootstrap text-primary-500 mr-2"></i> Bootstrap
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-wind text-primary-500 mr-2"></i> Tailwind CSS
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-react text-primary-500 mr-2"></i> React.js
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-php text-primary-500 mr-2"></i> PHP
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-database text-primary-500 mr-2"></i> MySQL
+                        </span>
                     </div>
                 </div>
 
@@ -697,47 +623,23 @@
                     <h3 class="text-xl font-semibold mb-6 flex items-center">
                         <i class="fas fa-microchip text-primary-500 mr-3"></i> Other Skills
                     </h3>
-                    <div class="space-y-4">
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Arduino</span>
-                                <span class="text-primary-500">85%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">IoT</span>
-                                <span class="text-primary-500">80%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 80%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">AI & Machine Learning</span>
-                                <span class="text-primary-500">78%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 78%"></div>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between mb-2">
-                                <span class="text-slate-300">Git & GitHub</span>
-                                <span class="text-primary-500">88%</span>
-                            </div>
-                            <div class="h-2 bg-slate-700 rounded-full overflow-hidden">
-                                <div class="h-full bg-gradient-to-r from-primary-500 to-accent-500 rounded-full progress-bar-animated"
-                                    style="width: 88%"></div>
-                            </div>
-                        </div>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-microchip text-primary-500 mr-2"></i> Arduino
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-network-wired text-primary-500 mr-2"></i> IoT
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fas fa-brain text-primary-500 mr-2"></i> AI & Machine Learning
+                        </span>
+                        <span
+                            class="px-4 py-2 bg-primary-500/10 text-primary-400 rounded-lg text-sm border border-primary-500/30 flex items-center tilt-badge">
+                            <i class="fab fa-git-alt text-primary-500 mr-2"></i> Git & GitHub
+                        </span>
                     </div>
                 </div>
             </div>
